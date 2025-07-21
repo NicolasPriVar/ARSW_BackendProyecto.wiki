@@ -27,6 +27,30 @@
 
 ---
 
+## 🧩 Historia 3: Iniciar la partida desde el lobby
+**Como** administrador,  
+**Quiero** iniciar la partida desde el lobby,  
+**Para que** los jugadores puedan comenzar a responder las preguntas.
+
+✅ **Criterios de aceptación:**
+- Solo el administrador ve el botón "Iniciar partida".
+- Al hacer clic, todos los jugadores son redirigidos a la primera pregunta.
+- No se puede volver atrás una vez iniciada.
+
+---
+
+## 🧩 Historia 4: Cargar preguntas desde la base de datos
+**Como** sistema,  
+**Quiero** obtener las preguntas y respuestas desde la base de datos,  
+**Para que** el contenido del juego sea dinámico y configurable.
+
+✅ **Criterios de aceptación:**
+- Las preguntas se cargan al iniciar la partida.
+- Cada pregunta tiene 4 opciones, con una marcada como correcta.
+- La colección se puede mezclar para cambiar el orden.
+
+---
+
 ## 🧩 Historia 5: Responder preguntas de selección múltiple
 **Como** jugador,  
 **Quiero** seleccionar una opción como respuesta a una pregunta,  
@@ -260,3 +284,67 @@
 ✅ **Criterios de aceptación:**
 - Se muestra un error si el código ingresado no está activo.
 - El sistema no permite avanzar si el código es inválido.
+
+---
+
+## 🧩 Historia 26: Controlar cantidad de preguntas por partida
+**Como** administrador,  
+**Quiero** definir cuántas preguntas se usarán en una partida,  
+**Para que** el juego se adapte a la duración deseada.
+
+✅ **Criterios de aceptación:**
+- El sistema permite configurar la cantidad de preguntas (por ejemplo, 5, 10, etc.) antes de iniciar la partida.
+- Las preguntas seleccionadas se eligen aleatoriamente de la base de datos.
+- No se repiten preguntas dentro de una misma sesión.
+- La partida finaliza automáticamente al responder la última pregunta.
+
+---
+
+## 🧩 Historia 27: Notificar a los jugadores que el tiempo ha terminado
+**Como** jugador,  
+**Quiero** saber cuándo se acabó el tiempo para responder,  
+**Para que** no me quede esperando sin saber qué pasó.
+
+✅ **Criterios de aceptación:**
+- Cuando el tiempo se agota, se muestra un mensaje como “Tiempo terminado” o “Respuesta no enviada”.
+- Las opciones de respuesta se desactivan automáticamente.
+- Se indica visualmente que no se registró respuesta si no se alcanzó a seleccionar.
+
+---
+
+## 🧩 Historia 28: Soportar reconexión del jugador antes del inicio
+**Como** jugador,  
+**Quiero** poder volver a ingresar al lobby si me desconecto antes de que comience,  
+**Para que** no pierda mi lugar.
+
+✅ **Criterios de aceptación:**
+- El sistema guarda el nombre del jugador mientras la partida no ha iniciado.
+- Si el jugador recarga la página o se desconecta, puede volver a ingresar con el mismo nombre y código.
+- Si se conecta con un nombre diferente, se crea una nueva entrada.
+- La lista del lobby se actualiza en tiempo real según el estado de conexión.
+
+---
+
+## 🧩 Historia 29: Prevenir múltiples respuestas desde el frontend
+**Como** desarrollador,  
+**Quiero** evitar que un jugador haga clic muchas veces en diferentes opciones,  
+**Para que** no haya respuestas duplicadas o erróneas.
+
+✅ **Criterios de aceptación:**
+- Una vez que el jugador selecciona una opción, todas las demás se deshabilitan.
+- El botón de enviar respuesta queda inactivo tras el primer envío.
+- El sistema ignora respuestas adicionales si ya se envió una.
+- El frontend impide interacciones extra hasta que llegue la siguiente pregunta.
+
+---
+
+## 🧩 Historia 30: Soporte para múltiples partidas activas
+**Como** sistema,  
+**Quiero** permitir varias partidas simultáneamente,  
+**Para que** diferentes grupos puedan jugar sin interferencias.
+
+✅ **Criterios de aceptación:**
+- Cada código de partida representa una sesión independiente.
+- Las acciones de una partida no afectan otras sesiones.
+- Los jugadores solo pueden acceder a los datos asociados a su código.
+- El sistema puede manejar múltiples partidas sin errores ni cruces de información.
