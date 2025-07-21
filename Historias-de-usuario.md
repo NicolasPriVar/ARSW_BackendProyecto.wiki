@@ -11,7 +11,6 @@
 - El sistema debe generar un código único de 6 caracteres.
 - El código debe estar disponible durante toda la partida.
 - Los jugadores no pueden unirse a la sesión si ya ha comenzado la primera pregunta.
-- El código debe caducar si no se usa en los siguientes 5 minutos.
 
 ---
 
@@ -25,31 +24,6 @@
 - Si el código no existe o expiró, se muestra un mensaje de error.
 - Si el jugador se une exitosamente, debe ver cuántos jugadores están en la sesión.
 - No se requiere autenticación (registro/correo).
-
----
-
-## 🧩 Historia 3: Ver cuántos jugadores han respondido
-**Como** jugador,  
-**Quiero** ver en tiempo real cuántos jugadores han respondido una pregunta,  
-**Para que** pueda saber cuándo se va a revelar la respuesta correcta.
-
-✅ **Criterios de aceptación:**
-- El contador de respuestas se actualiza en tiempo real.
-- No se muestran los nombres de quienes respondieron, solo el total.
-- El contador se bloquea cuando todos han respondido o el tiempo se agota.
-
----
-
-## 🧩 Historia 4: Enviar preguntas desde el administrador
-**Como** administrador,  
-**Quiero** controlar cuándo se lanza cada pregunta,  
-**Para que** todos los jugadores reciban la pregunta al mismo tiempo.
-
-✅ **Criterios de aceptación:**
-- El administrador debe tener botones de "Enviar pregunta" y "Mostrar resultados".
-- La pregunta se debe mostrar a todos los jugadores al mismo tiempo.
-- Los jugadores deben tener un límite de tiempo visible para responder.
-- El administrador puede ver el total de respuestas recibidas en tiempo real.
 
 ---
 
@@ -68,12 +42,11 @@
 
 ## 🧩 Historia 6: Ver resultados de cada pregunta
 **Como** jugador,  
-**Quiero** ver cuál era la respuesta correcta y cómo respondió el grupo,  
+**Quiero** ver cuál era la respuesta correcta  
 **Para que** pueda aprender del resultado.
 
 ✅ **Criterios de aceptación:**
 - Se muestra la opción correcta con un color o indicador visual.
-- Se muestra un gráfico con el porcentaje de respuestas por opción.
 - El jugador puede ver si su respuesta fue correcta o no.
 
 ---
