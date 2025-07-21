@@ -34,9 +34,21 @@ Mostrar cómo se comunican los distintos componentes del sistema de Mente Maestr
 - MongoDB Atlas
 - Protocolos (HTTP, WS)
 - Puertos utilizados  
-![image](https://github.com/user-attachments/assets/dbc3feb8-1b78-4f70-af20-0b341ff8cd15)
+<img width="1469" height="610" alt="image" src="https://github.com/user-attachments/assets/951702ae-1a6b-41fa-8d7e-5bf35f7ad2b2" />
 
 
 # Diagrama de infraestructura
+
+El siguiente diagrama representa la infraestructura del proyecto **Mente Maestra**, mostrando cómo se conectan los diferentes componentes del sistema y dónde se alojan.
+
+## 🎯 Objetivos del diagrama:
+
+- Visualizar la distribución de servicios: frontend, backend, base de datos.
+- Identificar puntos críticos de seguridad y comunicación.
+- Guiar el despliegue en entornos de desarrollo, prueba y producción.
+- Mejorar la comunicación entre equipos técnicos y no técnicos.
+- Planificar escalabilidad, disponibilidad y recuperación ante fallos.
+
+![diagrama infraestructura](https://github.com/user-attachments/assets/745adbfd-aa6c-47ba-ab6d-f71e7c68e8df)
 
 
